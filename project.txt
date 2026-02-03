@@ -1,1 +1,2 @@
-second lab 
+second lab
+adding features to my project  
